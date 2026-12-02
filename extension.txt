@@ -1,0 +1,8 @@
+Describe your extension(s) here before implementing them.
+
+
+For my extension, I will create SHEDEUR MODE, an interactive football simulator inspired by Shedeur Sanders. Players will control Shedeur during a fourth-quarter comeback, trailing 21–17 with 24 seconds remaining and 35 yards to the end zone.
+
+The game will feature three offensive plays: Slants, Four Verticals, and Hail Mary. Each play will generate animated receiver routes and defensive coverage using the Animator's existing Point, Line, and Path system. Players will study the coverage, select a receiver, and attempt passes that can result in completions, incompletions, interceptions, or touchdowns.
+
+I will also design a football themed interface. My goal is to combine animation with interactive decision making, transforming Animator into a football strategy game while preserving the original drawing editor and its functionality.
